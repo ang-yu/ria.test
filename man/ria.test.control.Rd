@@ -8,7 +8,7 @@ ria.test.control(
   crossfit_folds = 5L,
   mlr3superlearner_folds = 10L,
   lprime_folds = 2L,
-  epochs = 10L,
+  epochs = 100L,
   learning_rate = 0.001,
   batch_size = 64,
   device = c("cpu", "cuda", "mps"),
