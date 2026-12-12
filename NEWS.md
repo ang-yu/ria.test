@@ -1,4 +1,4 @@
-# ria.test 0.4.0.9000
+# ria.test 0.4.0.9001
 
 * Riesz networks now default to 100 epochs and dropout of 0.1. The default
   learning rate remains 0.001.
